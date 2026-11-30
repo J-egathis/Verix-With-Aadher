@@ -1,0 +1,14 @@
+{
+  "name": "verix-monorepo",
+  "version": "1.0.0",
+  "description": "VÉRIX – One-Time Event QR Verification System",
+  "private": true,
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "test": "cd server && node tests/verification.test.js",
+    "test:aadhaar": "cd server && node tests/aadhaar.test.js",
+    "build:client": "cd client && npm run build"
+  }
+}

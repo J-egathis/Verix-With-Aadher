@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="100%" role="img" aria-label="MS VERIX Aadhaar Verification Animated Architecture Pipeline">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#17233B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1628" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="blueAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="greenAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="laserGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowBlue" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowGold" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="310" rx="18" fill="url(#bgGrad)"/>
+  <rect width="960" height="310" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="308" rx="17" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Top Header Strip -->
+  <text x="480" y="34" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="3">
+    END-TO-END CRYPTOGRAPHIC QR + AADHAAR IDENTITY PIPELINE
+  </text>
+  <line x1="270" y1="45" x2="690" y2="45" stroke="url(#goldAccent)" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <!-- Animated Connecting Arrows (Card 1 -> Card 2) -->
+  <line x1="296" y1="168" x2="348" y2="168" stroke="#334155" stroke-width="2.5" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="348,162 358,168 348,174" fill="#38BDF8"/>
+  <circle r="4" cy="168" fill="#38BDF8" filter="url(#glowBlue)">
+    <animate attributeName="cx" values="298;348" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Connecting Arrows (Card 2 -> Card 3) -->
+  <line x1="612" y1="168" x2="664" y2="168" stroke="#334155" stroke-width="2.5" stroke-dasharray="5 5">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="664,162 674,168 664,174" fill="#FACC15"/>
+  <circle r="4" cy="168" fill="#FACC15" filter="url(#glowGold)">
+    <animate attributeName="cx" values="614;664" dur="1.4s" begin="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.4s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ==================== CARD 1: BULK QR ENGINE ==================== -->
+  <g transform="translate(36, 68)">
+    <rect width="260" height="205" rx="16" fill="url(#cardGrad)" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect width="260" height="5" rx="3" fill="url(#blueAccent)"/>
+
+    <!-- Step Pill -->
+    <rect x="16" y="18" width="66" height="20" rx="10" fill="#1E3A8A" fill-opacity="0.65" stroke="#3B82F6" stroke-width="0.8"/>
+    <text x="49" y="32" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, sans-serif" font-size="10" font-weight="800">STAGE 01</text>
+
+    <!-- Animated Mini QR Code Icon + Laser Scan Line -->
+    <g transform="translate(194, 16)">
+      <rect width="48" height="48" rx="9" fill="#0B1320" stroke="#334155" stroke-width="1"/>
+      <rect x="8" y="8" width="11" height="11" rx="2" fill="none" stroke="#60A5FA" stroke-width="2"/>
+      <rect x="12" y="12" width="3" height="3" fill="#60A5FA"/>
+      <rect x="29" y="8" width="11" height="11" rx="2" fill="none" stroke="#60A5FA" stroke-width="2"/>
+      <rect x="33" y="12" width="3" height="3" fill="#60A5FA"/>
+      <rect x="8" y="29" width="11" height="11" rx="2" fill="none" stroke="#60A5FA" stroke-width="2"/>
+      <rect x="12" y="33" width="3" height="3" fill="#60A5FA"/>
+      <rect x="25" y="25" width="5" height="5" fill="#93C5FD"/>
+      <rect x="33" y="25" width="7" height="5" fill="#60A5FA"/>
+      <rect x="25" y="33" width="15" height="6" fill="#38BDF8"/>
+      <!-- Moving scan laser -->
+      <rect x="4" y="8" width="40" height="2.5" rx="1" fill="url(#laserGrad)">
+        <animate attributeName="y" values="8;38;8" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="16" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">Cryptographic QR Passes</text>
+    <text x="16" y="83" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">1,000+ unique passes in ~150ms</text>
+
+    <!-- Feature Chips -->
+    <rect x="16" y="100" width="108" height="24" rx="7" fill="#0F172A" stroke="#334155"/>
+    <text x="70" y="116" text-anchor="middle" fill="#CBD5E1" font-family="Consolas, monospace" font-size="10.5" font-weight="700">SILVER-0001</text>
+
+    <rect x="132" y="100" width="112" height="24" rx="7" fill="#451A03" fill-opacity="0.7" stroke="#D97706"/>
+    <text x="188" y="116" text-anchor="middle" fill="#FDE047" font-family="Consolas, monospace" font-size="10.5" font-weight="700">BRASS-001 VIP</text>
+
+    <text x="16" y="146" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11">• SHA-256 256-bit token storage</text>
+    <text x="16" y="166" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11">• 3"×5" Printable A4 PDF &amp; Fast ZIP</text>
+    <text x="16" y="186" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">• Super Admin Restricted Issuance</text>
+  </g>
+
+  <!-- ==================== CARD 2: AADHAAR + SELFIE BINDING ==================== -->
+  <g transform="translate(352, 68)">
+    <rect width="260" height="205" rx="16" fill="url(#cardGrad)" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="260" height="5" rx="3" fill="url(#goldAccent)"/>
+
+    <rect x="16" y="18" width="66" height="20" rx="10" fill="#78350F" fill-opacity="0.65" stroke="#F59E0B" stroke-width="0.8"/>
+    <text x="49" y="32" text-anchor="middle" fill="#FDE68A" font-family="Segoe UI, sans-serif" font-size="10" font-weight="800">STAGE 02</text>
+
+    <!-- Animated Pulsing Shield Badge -->
+    <g transform="translate(194, 16)">
+      <circle cx="24" cy="24" r="21" fill="#F59E0B" fill-opacity="0.12">
+        <animate attributeName="r" values="18;24;18" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.22;0.05;0.22" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <rect width="48" height="48" rx="9" fill="#0B1320" stroke="#D97706" stroke-width="1"/>
+      <path d="M24 10 L36 15 V24 C36 31 30.8 36.4 24 39 C17.2 36.4 12 31 12 24 V15 Z" fill="#F59E0B" fill-opacity="0.2" stroke="#FACC15" stroke-width="2"/>
+      <path d="M18.5 24.5 L22.2 28.2 L30 20.5" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="16" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">Aadhaar + Selfie Binding</text>
+    <text x="16" y="83" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">Encrypted identity linked to pass</text>
+
+    <!-- Masked Aadhaar Pill -->
+    <rect x="16" y="100" width="228" height="24" rx="7" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <text x="116" y="116" text-anchor="middle" fill="#FDE047" font-family="Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.5">XXXX XXXX 9012</text>
+    <circle cx="225" cy="112" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="16" y="146" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11">• Live Selfie + Aadhaar Card Photo</text>
+    <text x="16" y="166" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11">• Verhoeff Checksum + AES-256-GCM</text>
+    <text x="16" y="186" fill="#FACC15" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">• 1 Aadhaar = 1 Pass / Event (409 Lock)</text>
+  </g>
+
+  <!-- ==================== CARD 3: 2-STEP GATE SCANNER ==================== -->
+  <g transform="translate(668, 68)">
+    <rect width="256" height="205" rx="16" fill="url(#cardGrad)" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="256" height="5" rx="3" fill="url(#greenAccent)"/>
+
+    <rect x="16" y="18" width="66" height="20" rx="10" fill="#064E3B" fill-opacity="0.7" stroke="#10B981" stroke-width="0.8"/>
+    <text x="49" y="32" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, sans-serif" font-size="10" font-weight="800">STAGE 03</text>
+
+    <!-- Animated Live Indicator -->
+    <g transform="translate(184, 18)">
+      <rect width="56" height="20" rx="10" fill="#052E16" stroke="#22C55E" stroke-width="0.9"/>
+      <circle cx="13" cy="10" r="3.5" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="34" y="14" text-anchor="middle" fill="#86EFAC" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="800">LIVE</text>
+    </g>
+
+    <text x="16" y="64" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">2-Step Gate Verification</text>
+    <text x="16" y="83" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">Visual photo check before entry</text>
+
+    <!-- Confirm / Reject Action Pills -->
+    <rect x="16" y="100" width="110" height="24" rx="7" fill="#059669"/>
+    <text x="71" y="116" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="800">✓ CONFIRM</text>
+
+    <rect x="134" y="100" width="106" height="24" rx="7" fill="#DC2626"/>
+    <text x="187" y="116" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="800">✕ MISMATCH</text>
+
+    <text x="16" y="146" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11">• Side-by-Side Zoomable Photos + Eye</text>
+    <text x="16" y="166" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11">• Strict Block / Warning Mode Toggle</text>
+    <text x="16" y="186" fill="#34D399" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">• Atomic InnoDB Zero-Double-Entry</text>
+  </g>
+
+  <!-- Bottom Live Metrics Strip -->
+  <text x="480" y="294" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="10.5">
+    SECURITY GATE PIN  •  LAN / IP GUARD  •  SINGLE-DEVICE SESSION LOCK  •  55/55 AUTOMATED TESTS PASSING
+  </text>
+</svg>

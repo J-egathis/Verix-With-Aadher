@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  body {
+    overflow-x: clip;
+  }
+}
+
+/* Hide visible scrollbar tracks/thumbs across the software while keeping smooth scrolling */
+* {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+*::-webkit-scrollbar {
+  width: 0px !important;
+  height: 0px !important;
+  display: none !important;
+}
+
+/* Lock mobile scanner page strictly to dynamic viewport height with zero vertical scroll */
+.scanner-viewport-lock {
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  overflow: hidden !important;
+  overscroll-behavior: none !important;
+}
+
+/* Html5Qrcode styling overrides for clean modern scanner */
+#qr-reader {
+  border: none !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+#qr-reader video {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 14px !important;
+}
+#qr-reader__scan_region {
+  background: transparent !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+#qr-reader__dashboard {
+  display: none !important;
+}
+#qr-shaded-region {
+  display: none !important;
+}
+
+/* Print Report: print ONLY the report content (no navbar, sidebar, buttons), true colours, clean A4 */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+  html,
+  body,
+  #root {
+    background: #ffffff !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  header.fixed,
+  aside,
+  .fixed.inset-x-0,
+  .print\:hidden {
+    display: none !important;
+  }
+  .pt-16 {
+    padding-top: 0 !important;
+  }
+  main {
+    padding-left: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  main > div {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  .shadow-xs,
+  .shadow-sm,
+  .shadow-md,
+  .shadow-lg {
+    box-shadow: none !important;
+  }
+  tr,
+  .rounded-xl {
+    break-inside: avoid;
+  }
+}

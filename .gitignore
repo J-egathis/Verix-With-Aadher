@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Environment variables & secrets (NEVER commit)
+.env
+.env.local
+.env.production
+.env.*.local
+server/config/key.pem
+server/config/cert.pem
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Generated files / Exports / Deployment Archives
+server/storage/exports/*.pdf
+server/storage/exports/*.zip
+server/storage/exports/*.png
+server/storage/exports/*.tmp
+!server/storage/exports/.gitkeep
+MS-VERIX-HOSTINGER.zip
+
+# Private Attendee Aadhaar & Live Selfie Photos (NEVER commit)
+server/storage/aadhaar/*
+!server/storage/aadhaar/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
