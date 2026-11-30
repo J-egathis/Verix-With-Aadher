@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1320,50:1E3A8A,100:D97706&height=210&section=header&text=MS%20VERIX%20•%20AADHAAR&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=One-Time%20Cryptographic%20QR%20+%20Aadhaar%20%26%20Live%20Selfie%20Verification%20Engine&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="MS VERIX Aadhaar Banner" />
+<!-- Self-Hosted Animated Header Banner (Zero External Broken Links) -->
+<img src="./docs/verix-header-banner.svg" width="100%" alt="MS VERIX Aadhaar Banner" />
 
 <!-- Animated Typing Hero -->
 <a href="https://github.com/J-egathis/Verix-With-Aadher">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=780&height=42&lines=Scan.+Verify+Aadhaar+%26+Live+Selfie.+Grant+Entry.;1%2C000%2B+Cryptographic+Silver+%26+VIP+Brass+QR+Passes+in+~150ms;Verhoeff+Checksum+%E2%80%A2+AES-256-GCM+Encrypted+%E2%80%A2+Eye+Toggle+Masking;2-Step+Gate+Confirm%2FReject+%E2%80%A2+Zero+Double-Entry+InnoDB+Locking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=820&height=40&lines=Scan.+Verify+Aadhaar+%26+Live+Selfie.+Grant+Entry.;1%2C000%2B+Silver+%26+VIP+Brass+QR+Passes+in+~150ms;Verhoeff+Checksum+%7C+AES-256-GCM+Encrypted+%7C+Eye+Toggle;2-Step+Gate+Confirm+%26+Reject+%7C+Zero+Double-Entry+InnoDB" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -266,10 +266,33 @@ Verix-With-Aadher/
 
 ---
 
+## 👨‍💻 Developer Bio
+
 <div align="center">
 
-**Built for Ultra-Fast, Tamper-Proof Event Access Control**
+<a href="https://github.com/J-egathis">
+  <img src="./docs/developer-bio.svg" width="88%" alt="Jegathis M — Full Stack Developer And Software Developer" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,50:1E3A8A,100:0B1320&height=110&section=footer&text=MS%20VERIX%20•%20Scan.%20Verify%20Identity.%20Enter.&fontSize=16&fontColor=F8FAFC&fontAlignY=72" width="100%" alt="MS VERIX Footer" />
+<br/><br/>
+
+| Field | Details |
+| :--- | :--- |
+| **👤 Name** | **Jegathis M** |
+| **💼 Role** | **Full Stack Developer And Software Developer** |
+| **🔗 GitHub Profile** | [**J-egathis (Jegathis M)**](https://github.com/J-egathis) |
+
+<p>
+  <a href="https://github.com/J-egathis">
+    <img src="https://img.shields.io/badge/GitHub-J--egathis%20(Jegathis%20M)-181717?style=for-the-badge&logo=github&logoColor=white" alt="J-egathis GitHub Profile"/>
+  </a>
+  <img src="https://img.shields.io/badge/Role-Full%20Stack%20%26%20Software%20Developer-2563EB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Full Stack & Software Developer"/>
+</p>
+
+<br/>
+
+**Built with Precision for Ultra-Fast, Tamper-Proof Event Access Control**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,50:1E3A8A,100:0B1320&height=110&section=footer&text=MS%20VERIX%20%E2%80%A2%20Scan.%20Verify%20Identity.%20Enter.&fontSize=16&fontColor=F8FAFC&fontAlignY=72" width="100%" alt="MS VERIX Footer" />
 
 </div>

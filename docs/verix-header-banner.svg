@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="100%" role="img" aria-label="MS VERIX Aadhaar Animated Header Banner">
+  <defs>
+    <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="52%" stop-color="#172B5E"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="scanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="bannerClip">
+      <rect width="1000" height="220" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Gradient & Subtle Tech Dots -->
+    <rect width="1000" height="220" fill="url(#hdrBg)"/>
+    <rect width="1000" height="220" fill="url(#dotGrid)"/>
+
+    <!-- Animated Glowing Ambient Orbs -->
+    <circle cx="150" cy="40" r="110" fill="#2563EB" fill-opacity="0.18">
+      <animate attributeName="cx" values="140;210;140" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="860" cy="170" r="130" fill="#F59E0B" fill-opacity="0.18">
+      <animate attributeName="cx" values="870;790;870" dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Smooth Animated Bottom Waves -->
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,158 C240,122 460,194 720,150 C860,126 940,152 1000,144 L1000,220 L0,220 Z;
+                M0,146 C260,188 500,120 760,162 C890,182 950,146 1000,158 L1000,220 L0,220 Z;
+                M0,158 C240,122 460,194 720,150 C860,126 940,152 1000,144 L1000,220 L0,220 Z"/>
+    </path>
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,176 C280,204 540,144 820,180 C920,192 965,174 1000,168 L1000,220 L0,220 Z;
+                M0,168 C260,146 560,202 800,166 C910,150 960,180 1000,178 L1000,220 L0,220 Z;
+                M0,176 C280,204 540,144 820,180 C920,192 965,174 1000,168 L1000,220 L0,220 Z"/>
+    </path>
+
+    <!-- Animated Top Scanning Beam -->
+    <rect x="-260" y="0" width="260" height="3" fill="url(#scanBar)">
+      <animate attributeName="x" values="-260;1000" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top Security Pill -->
+    <g transform="translate(366, 26)">
+      <rect width="268" height="24" rx="12" fill="#0B1320" fill-opacity="0.7" stroke="#FACC15" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="16" cy="12" r="3.5" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="142" y="16" text-anchor="middle" fill="#FDE68A" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.8">
+        CRYPTOGRAPHIC QR + AADHAAR
+      </text>
+    </g>
+
+    <!-- Main Hero Title -->
+    <text x="500" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="52" font-weight="900" letter-spacing="2">
+      MS VERIX <tspan fill="url(#goldText)">• AADHAAR</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="500" y="142" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="0.5">
+      One-Time Event QR Pass &amp; Live Selfie + Aadhaar Identity Verification Platform
+    </text>
+
+    <!-- Micro Feature Strip -->
+    <text x="500" y="182" text-anchor="middle" fill="#93C5FD" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+      VERHOEFF VERIFIED  •  AES-256-GCM ENCRYPTED  •  2-STEP GATE CONFIRM  •  ZERO DOUBLE-ENTRY
+    </text>
+
+    <!-- Crisp Border -->
+    <rect x="1" y="1" width="998" height="218" rx="17" fill="none" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5"/>
+  </g>
+</svg>
